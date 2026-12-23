@@ -7,7 +7,24 @@ Sature volontairement le son du micro. Deux versions :
 - `MicroSature.cs` : application Windows, avec retour son et mode « EXTRÊME » (graves et son cassé).
 - `micro-sature.html` : page web à ouvrir dans un navigateur.
 
-Pour envoyer le son dans Discord, choisissez « CABLE Input » comme sortie (nécessite un câble audio virtuel).
+## Envoyer le son dans Discord ou un jeu
+
+L'application ne crée pas de micro. Il faut un périphérique audio virtuel : **Voicemeeter** ou **VB-CABLE**
+(gratuits, de VB-Audio : https://vb-audio.com). Redémarrez le PC après l'installation.
+
+### Avec Voicemeeter
+
+1. Ouvrez Voicemeeter et laissez-le ouvert.
+2. Dans MicroSature : « Micro » = votre vrai micro, « Sortie » = **Voicemeeter Input**.
+3. Dans Voicemeeter, sur la tranche « Virtual Input », activez **B** (ou **B1**).
+4. Dans Discord ou le jeu : micro = **Voicemeeter Output** (ou **Voicemeeter Out B1**).
+
+### Avec VB-CABLE
+
+1. Dans MicroSature : « Sortie » = **CABLE Input**.
+2. Dans Discord ou le jeu : micro = **CABLE Output**.
+
+Dans Discord, désactivez la suppression de bruit et le contrôle automatique du gain, sinon l'effet est atténué.
 
 Attention au volume, surtout au casque.
 
