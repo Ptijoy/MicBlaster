@@ -409,7 +409,7 @@ class Fenetre : Form
     Fenetre()
     {
         SuspendLayout();
-        Text = "Micro saturé";
+        Text = "MicBlaster";
         Font = new Font("Segoe UI", 10);
         BackColor = Theme.Fond;
         ForeColor = Theme.Texte;
