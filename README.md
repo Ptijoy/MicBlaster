@@ -33,3 +33,18 @@ Attention au volume, surtout au casque.
 ```
 C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /codepage:65001 /target:winexe /optimize /out:MicBlaster.exe MicBlaster.cs
 ```
+
+## Télécharger
+
+Va dans [Releases](https://github.com/Ptijoy/MicBlaster/releases) et prends `MicBlaster.exe` (sans installation) ou `MicBlaster.msi` (installateur).
+
+## Pas de signature : l'avertissement est normal
+
+Les `.exe` et `.msi` de ce projet **ne sont pas signés** (un certificat de signature est payant).
+Windows SmartScreen peut afficher « Windows a protégé votre ordinateur », et certains antivirus
+peuvent signaler un programme non signé et peu téléchargé (faux positif).
+
+- SmartScreen : **Informations complémentaires → Exécuter quand même**.
+- Télécharge uniquement depuis la page [Releases](https://github.com/Ptijoy/MicBlaster/releases) de ce dépôt.
+- Pour vérifier un fichier, compare son empreinte : `Get-FileHash .\MicBlaster.exe -Algorithm SHA256`
+- En cas de doute, ne désactive pas ton antivirus : compile toi-même depuis le code source.
