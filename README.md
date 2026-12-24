@@ -1,50 +1,54 @@
 # MicBlaster
 
+**English** · [Français](README.fr.md)
+
 *by Ptijoy*
 
-Sature volontairement le son du micro. Deux versions :
+Distorts your microphone sound on purpose. Two versions:
 
-- `MicBlaster.cs` : application Windows, avec retour son et mode « EXTRÊME » (graves et son cassé).
-- `micblaster.html` : page web à ouvrir dans un navigateur.
+- `MicBlaster.cs`: Windows app, with monitoring and an "EXTRÊME" (extreme) mode (bass and broken sound).
+- `micblaster.html`: web page to open in a browser.
 
-## Envoyer le son dans Discord ou un jeu
+The interface is in French.
 
-L'application ne crée pas de micro. Il faut un périphérique audio virtuel : **Voicemeeter** ou **VB-CABLE**
-(gratuits, de VB-Audio : https://vb-audio.com). Redémarrez le PC après l'installation.
+## Sending the sound to Discord or a game
 
-### Avec Voicemeeter
+The app does not create a microphone. You need a virtual audio device: **Voicemeeter** or **VB-CABLE**
+(free, from VB-Audio: https://vb-audio.com). Restart the PC after installing.
 
-1. Ouvrez Voicemeeter et laissez-le ouvert.
-2. Dans MicBlaster : « Micro » = votre vrai micro, « Sortie » = **Voicemeeter Input**.
-3. Dans Voicemeeter, sur la tranche « Virtual Input », activez **B** (ou **B1**).
-4. Dans Discord ou le jeu : micro = **Voicemeeter Output** (ou **Voicemeeter Out B1**).
+### With Voicemeeter
 
-### Avec VB-CABLE
+1. Open Voicemeeter and leave it open.
+2. In MicBlaster: "Micro" (microphone) = your real microphone, "Sortie" (output) = **Voicemeeter Input**.
+3. In Voicemeeter, on the "Virtual Input" strip, enable **B** (or **B1**).
+4. In Discord or the game: microphone = **Voicemeeter Output** (or **Voicemeeter Out B1**).
 
-1. Dans MicBlaster : « Sortie » = **CABLE Input**.
-2. Dans Discord ou le jeu : micro = **CABLE Output**.
+### With VB-CABLE
 
-Dans Discord, désactivez la suppression de bruit et le contrôle automatique du gain, sinon l'effet est atténué.
+1. In MicBlaster: "Sortie" (output) = **CABLE Input**.
+2. In Discord or the game: microphone = **CABLE Output**.
 
-Attention au volume, surtout au casque.
+In Discord, turn off noise suppression and automatic gain control, otherwise the effect is weakened.
 
-## Compilation de la version Windows
+Watch the volume, especially with headphones.
+
+## Building the Windows version
 
 ```
 C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /codepage:65001 /target:winexe /optimize /out:MicBlaster.exe MicBlaster.cs
 ```
 
-## Télécharger
+## Download
 
-Va dans [Releases](https://github.com/Ptijoy/MicBlaster/releases) et prends `MicBlaster.exe` (sans installation) ou `MicBlaster.msi` (installateur).
+Go to [Releases](https://github.com/Ptijoy/MicBlaster/releases) and get `MicBlaster.exe` (no installation) or `MicBlaster.msi` (installer).
 
-## Pas de signature : l'avertissement est normal
+## Not signed: the warning is expected
 
-Les `.exe` et `.msi` de ce projet **ne sont pas signés** (un certificat de signature est payant).
-Windows SmartScreen peut afficher « Windows a protégé votre ordinateur », et certains antivirus
-peuvent signaler un programme non signé et peu téléchargé (faux positif).
+This project's `.exe` and `.msi` files are **not signed** (a signing certificate costs money).
+Windows SmartScreen may show "Windows protected your PC", and some antivirus programs
+may flag an unsigned, rarely downloaded program (false positive).
 
-- SmartScreen : **Informations complémentaires → Exécuter quand même**.
-- Télécharge uniquement depuis la page [Releases](https://github.com/Ptijoy/MicBlaster/releases) de ce dépôt.
-- Pour vérifier un fichier, compare son empreinte : `Get-FileHash .\MicBlaster.exe -Algorithm SHA256`
-- En cas de doute, ne désactive pas ton antivirus : compile toi-même depuis le code source.
+- SmartScreen: **More info → Run anyway**.
+- Only download from this repository's [Releases](https://github.com/Ptijoy/MicBlaster/releases) page.
+- To check a file, compare its hash: `Get-FileHash ./MicBlaster.exe -Algorithm SHA256`
+- If in doubt, do not disable your antivirus: build it yourself from the source code.
